@@ -1,0 +1,15 @@
+# Protect unpublished laboratory experimental data
+*.xlsx
+*.xls
+Monitor*.txt
+monitor*.txt
+*.csv
+*.tsv
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
